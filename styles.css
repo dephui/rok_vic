@@ -1,0 +1,53 @@
+.quizz {
+	display: none;
+}
+
+#restart {
+	display: none;
+}
+
+h1 {
+	margin-bottom: 50px;
+}
+
+body {
+	background-color: #EEFFDC;
+	font-family: "tahoma";
+	text-align: center;
+}
+
+#quiz {
+	border-radius: 10px;
+	border: 2px solid black;
+	padding-bottom: 20px;
+	padding-top: 20px; 
+	margin-right: 10%;
+	margin-left: 10%;
+	text-align: center;
+	background-color: #EEFFEB;
+}
+
+#start {
+	font-size: large;
+	background-color: #50C878;
+	border-radius: 7px;
+	padding: 5px;
+	color: white;
+}
+
+.ans-but {
+	background-color: #50C878;
+	border-radius: 5px;
+	padding: 4px;
+	font-size: large;
+	width: 70%;
+	margin: 5px;
+	font-weight: bolder;
+	color: white;
+}
+
+#result {
+	display: none;
+	font-weight: bolder;
+	font-size: larger;
+}

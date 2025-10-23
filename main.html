@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Кто ты в райз оф кингдомс</title>
+		<meta charset="utf-8">
+		<link rel="stylesheet" type="text/css" href="styles.css">
+		<script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+		<script type="text/javascript" src="script.js"></script>
+	</head>
+	<body>
+		<h1>Кто ты в райз оф кингдомс</h1>
+		
+		<div id="quiz">
+			<button id="start" onclick="start()">Узнать</button>
+			<div class="quizz" id="q1" id="q">
+				<h3>Нравиться ли тебе райз?</h3>
+				<button onclick="a_yes()" class="ans-but">Да</button><br>
+				<button onclick="a_no()" class="ans-but">Нет</button><br>
+				<button onclick="nek()" class="ans-but">Не играю</button>
+			</div>
+			<div class="quizz" id="q2" id="q">
+				<h3>За какой тип ты играешь?</h3>	
+				<button onclick="inf()" class="ans-but">Пехота</button><br>
+				<button onclick="cav()" class="ans-but">Кавалерия</button><br>
+				<button onclick="arch()" class="ans-but">Стрелки</button><br>
+				<button onclick="siege()" class="ans-but">Тараны</button><br>			
+			</div>
+			<div class="quizz" id="qinf" id="q">
+				<h3>Ричард хорший командир?</h3>
+				<button onclick="a_inf()" class="ans-but">Да</button><br>
+				<button onclick="b_inf()" class="ans-but">Нет</button><br>
+				<button onclick="c_inf()" class="ans-but">Он просто лучший командир, самый полезный, имбовый. Просто гениальная имба</button><br>
+			</div>
+			<div class="quizz" id="qcav" id="q">
+				<h3>Ты купил Миномото?</h3>
+				<button onclick="a_cav()" class="ans-but">Да, сделал его 5511</button><br>
+				<button onclick="b_cav()" class="ans-but">Да, зафулил его</button><br>
+				<button onclick="c_cav()" class="ans-but">Потратил на него соточку и понял, что он бесполезный</button><br>
+				<button onclick="d_cav()" class="ans-but">Нет</button><br>
+			</div>
+			<div class="quizz" id="qarch" id="q">
+				<h3>Ты сожалеешь о своем выборе?</h3>
+				<button onclick="a_arch()" class="ans-but">Да</button><br>
+				<button onclick="b_arch()" class="ans-but">Нет</button><br>
+			</div>
+			<div class="quizz" id="qsiege" id="q">
+				<h3>UwU?</h3>
+				<button onclick="a_siege()" class="ans-but">UwU</button><br>
+				<button onclick="b_siege()" class="ans-but">WTF?</button><br>
+			</div>
+			<div class="quizz" id="qqsiege" id="q">
+				<h3>Кто лучше?</h3>
+				<button onclick="isi()" class="ans-but">Исида</button><br>
+				<button onclick="kleo()" class="ans-but">Клеопатра</button><br>
+				<button onclick="son()" class="ans-but">Сондок</button>
+			</div>
+			<div class="quizz" id="qqinf" id="q">
+				<h3>Ждешь Александра?</h3>
+				<button onclick="a_qinf()" class="ans-but">Да</button><br> <!-- ты истиненный пехотинец  -->
+				<button onclick="b_qinf()" class="ans-but">Конечно. Ричард хорош, но Алекс лучше</button><br> <!-- Ты севчик -->
+				<button onclick="c_qinf()" class="ans-but">Нафиг он нужен, если еть Ричард</button><br> <!-- Ты максончик, но бес Деспасито -->
+			</div>
+			<div class="quizz" id="sinf" id="q">
+				<h3>Шапка, история?</h3>
+				<button onclick="a_sinf()" class="ans-but">Я в футбол играю</button><br>
+				<button onclick="b_sinf()" class="ans-but">Что это за чепуха?</button><br>
+			</div>
+			<div class="quizz" id="qqcav" id="q">
+				<h3>Ждешь Саладина?</h3>
+				<button onclick="a_salad()" class="ans-but">Да</button><br> <!-- куда там, ты его не получишь. переходи на пехоту -->
+				<button onclick="b_salad()" class="ans-but">Нет, я жду сезон завоевания</button><br> <!-- ну ты и дибил, переходи на пехоту или удали игру нафиг -->
+			</div>
+			<div class="quizz" id="ccav" id="q">
+				<h3>У тебя есть десант?</h3>
+				<button onclick="a_ccav()" class="ans-but">Да</button><br> 
+				<button onclick="b_ccav()" class="ans-but">Нет</button><br> <!-- тогда ты донатер -->
+			</div>
+			<div class="quizz" id="qcavd" id="q">
+				<h3>Драконий копейщик или Невский?</h3>
+				<button onclick="a_dcav()" class="ans-but">Драконий копейщик</button><br>
+				<button onclick="b_dcav()" class="ans-but">Невский</button>
+			</div>
+			<div class="quizz" id="lcav" id="q">
+				<h3>Ты камень?</h3>
+				<button onclick="l_cav()" class="ans-but">Куда там, сам ты камень</button><br>
+				<button onclick="l_cav()" class="ans-but">Ага, конечно, рассказывай</button>
+			</div>
+			<p id="result"></p>
+		</div>
+		
+		<!--<button onclick="restart()" id="restart">ПЕРЕЗАПУСТИТЬ</button>-->
+	</body>
+</html>
